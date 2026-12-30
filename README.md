@@ -21,7 +21,7 @@
 
 **AI and Machine Learning**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logoColor=white&logo=tensorflow) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logoColor=white&logo=pytorch) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logoColor=white&logo=scikitlearn) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logoColor=white&logo=opencv) ![Edge Impulse](https://img.shields.io/badge/Edge_Impulse-3B47C2?style=flat-square&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logoColor=white&logo=numpy) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logoColor=white&logo=pandas)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logoColor=white&logo=tensorflow) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logoColor=white&logo=pytorch) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logoColor=white&logo=scikitlearn) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logoColor=white&logo=opencv) ![Edge Impulse](https://img.shields.io/badge/Edge_Impulse-3B47C2?style=flat-square&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logoColor=white&logo=numpy) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logoColor=white&logo=pandas)
 
 **Electronics Design**
 
@@ -44,6 +44,8 @@
 ---
 
 ## GitHub Dashboard
+
+![Project dashboard](./dashboard.svg)
 
 ![Followers](https://img.shields.io/github/followers/prajwalchitte46?style=flat-square&logo=github)
 ![Stars](https://img.shields.io/github/stars/prajwalchitte46?style=flat-square&logo=github)
